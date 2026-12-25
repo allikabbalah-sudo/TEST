@@ -1,0 +1,727 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11120f">
+  <meta name="description" content="Семья Ноах помогает разобраться в отношениях и браке через каббалистическую традицию, которая передаётся в нашей семье из поколения в поколение. Начать можно с бесплатного индивидуального разбора.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Семья Ноах | Каббалистический разбор отношений и брака">
+  <meta property="og:description" content="Семейная каббалистическая традиция из поколения в поколение — для понимания отношений, брака и связи между людьми.">
+  <title>Семья Ноах | Каббалистический разбор отношений и брака</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #11120f; --bg2: #171914; --panel: #1c1e18; --panel2: #22241d;
+      --ink: #f3f0e7; --muted: #b9b7aa; --soft: #8e9183; --gold: #c9ad72;
+      --gold2: #e0c991; --line: rgba(201,173,114,.22); --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif; --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body { margin: 0; color: var(--ink); background: var(--bg); font-family: var(--sans); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    .wrap { width: min(var(--max), calc(100% - 44px)); margin: 0 auto; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 12px; color: var(--gold2); font-size: 11px; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; }
+    .eyebrow:before { content: ""; width: 30px; height: 1px; background: var(--gold); }
+    h1,h2,h3,p { margin-top: 0; }
+    h1,h2,h3 { font-family: var(--serif); font-weight: 400; line-height: 1.14; }
+    h1 { font-size: clamp(43px, 6vw, 76px); letter-spacing: -.035em; max-width: 760px; margin: 25px 0 24px; }
+    h2 { font-size: clamp(34px, 4.2vw, 53px); letter-spacing: -.025em; margin: 17px 0 20px; }
+    h3 { font-size: 25px; margin-bottom: 12px; }
+    p { color: var(--muted); }
+    .gold { color: var(--gold2); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 54px; padding: 0 25px; border: 1px solid var(--gold); background: var(--gold); color: #171710; font-size: 12px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; transition: .2s ease; cursor: pointer; }
+    .btn:hover { background: var(--gold2); border-color: var(--gold2); transform: translateY(-2px); }
+    .btn-outline { background: transparent; color: var(--ink); border-color: rgba(243,240,231,.32); }
+    .btn-outline:hover { color: #171710; border-color: var(--gold2); }
+    .arrow { font-size: 18px; line-height: 1; }
+    header { position: sticky; top: 0; z-index: 20; background: rgba(17,18,15,.92); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255,255,255,.07); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-family: var(--serif); font-size: 22px; letter-spacing: .02em; white-space: nowrap; }
+    .brand-mark { width: 31px; height: 31px; border: 1px solid var(--gold); transform: rotate(45deg); display: grid; place-items: center; }
+    .brand-mark span { width: 11px; height: 11px; border: 1px solid var(--gold); display: block; }
+    .nav-links { display: flex; align-items: center; gap: 30px; color: var(--muted); font-size: 12px; }
+    .nav-links a:hover { color: var(--gold2); }
+    .nav .btn { min-height: 42px; padding: 0 17px; font-size: 10px; }
+    .menu-toggle { display: none; background: none; color: var(--ink); border: 1px solid var(--line); padding: 8px 11px; }
+    .hero { position: relative; overflow: hidden; min-height: 690px; display: flex; align-items: center; border-bottom: 1px solid var(--line); }
+    .hero:before { content: ""; position: absolute; width: 760px; height: 760px; right: -80px; top: -40px; border: 1px solid rgba(201,173,114,.13); border-radius: 50%; box-shadow: 0 0 0 55px rgba(201,173,114,.025), 0 0 0 110px rgba(201,173,114,.02), 0 0 0 165px rgba(201,173,114,.015); }
+    .hero:after { content: ""; position: absolute; right: 115px; top: 85px; width: 420px; height: 500px; opacity: .45; background: radial-gradient(ellipse at center, rgba(201,173,114,.16), transparent 68%); pointer-events: none; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 40px; align-items: center; position: relative; z-index: 1; padding: 90px 0 100px; }
+    .hero-copy { max-width: 740px; }
+    .hero-copy > p { max-width: 620px; font-size: 17px; line-height: 1.8; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin: 32px 0 25px; }
+    .micro { color: var(--soft); font-size: 12px; }
+    .hero-art { position: relative; min-height: 410px; display: grid; place-items: center; }
+    .seal { width: min(100%, 390px); aspect-ratio: 1; position: relative; display: grid; place-items: center; }
+    .seal svg { width: 100%; height: 100%; overflow: visible; }
+    .seal-caption { position: absolute; bottom: 2px; left: 0; right: 0; text-align: center; color: var(--gold2); font-family: var(--serif); font-size: 15px; letter-spacing: .14em; text-transform: uppercase; }
+    .trust-strip { background: #191b16; border-bottom: 1px solid var(--line); }
+    .trust-items { display: grid; grid-template-columns: repeat(3,1fr); }
+    .trust-item { padding: 23px 25px; text-align: center; color: var(--muted); font-size: 12px; letter-spacing: .04em; border-right: 1px solid var(--line); }
+    .trust-item:last-child { border: 0; }
+    .trust-item strong { display: block; color: var(--gold2); font-family: var(--serif); font-size: 19px; font-weight: 400; margin-bottom: 4px; }
+    section { padding: 105px 0; }
+    .section-head { max-width: 720px; margin-bottom: 48px; }
+    .section-head p { max-width: 650px; font-size: 16px; }
+    .two-col { display: grid; grid-template-columns: .9fr 1.1fr; gap: 90px; align-items: start; }
+    .side-note { border-left: 1px solid var(--gold); padding: 8px 0 8px 25px; color: var(--muted); font-family: var(--serif); font-size: 22px; line-height: 1.5; }
+    .cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+    .card { background: linear-gradient(145deg, var(--panel), #171914); border: 1px solid var(--line); padding: 30px; min-height: 245px; }
+    .card-num { color: var(--gold); font-family: var(--serif); font-size: 17px; margin-bottom: 27px; }
+    .card p { margin-bottom: 0; font-size: 14px; }
+
+    .source-gallery { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 18px; }
+    .source-card { min-width: 0; background: #191b16; border: 1px solid var(--line); }
+    .source-card img { display: block; width: 100%; height: 250px; object-fit: cover; }
+    .source-card .source-copy { padding: 22px 23px 24px; }
+    .source-card h3 { margin: 0 0 8px; font-size: 21px; }
+    .source-card p { margin: 0; font-size: 13px; color: var(--muted); }
+    .source-note { margin-top: 22px; color: var(--soft); font-size: 11px; }
+    .dark-section { background: var(--bg2); border-top: 1px solid rgba(255,255,255,.04); border-bottom: 1px solid rgba(255,255,255,.04); }
+    .steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 35px; counter-reset: step; }
+    .step { border-top: 1px solid var(--gold); padding-top: 22px; }
+    .step .num { font-family: var(--serif); color: var(--gold); font-size: 34px; margin-bottom: 22px; }
+    .step p { font-size: 14px; }
+    .approach-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .approach { padding: 28px 30px; background: var(--panel); border: 1px solid rgba(255,255,255,.06); }
+    .approach h3 { font-size: 22px; }
+    .approach p { margin: 0; font-size: 14px; }
+    .quote-band { padding: 65px 0; background: #202119; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); text-align: center; }
+    .quote-band blockquote { max-width: 850px; margin: 0 auto; color: var(--ink); font: 400 clamp(25px,3.2vw,38px)/1.4 var(--serif); }
+    .quote-band p { margin: 17px 0 0; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold2); }
+    .fit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .fit { padding: 30px; border: 1px solid var(--line); background: var(--panel); }
+    .fit h3 { display: flex; align-items: center; gap: 12px; }
+    .fit h3:before { content: ""; width: 7px; height: 7px; background: var(--gold); border-radius: 50%; }
+    .fit p { margin: 0; font-size: 14px; }
+    .faq { max-width: 850px; border-top: 1px solid var(--line); }
+    details { border-bottom: 1px solid var(--line); padding: 22px 0; }
+    summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 25px; color: var(--ink); font-family: var(--serif); font-size: 21px; }
+    summary::-webkit-details-marker { display: none; }
+    summary:after { content: "+"; color: var(--gold); font-family: var(--sans); font-size: 23px; }
+    details[open] summary:after { content: "−"; }
+    details p { max-width: 760px; margin: 15px 35px 0 0; font-size: 14px; }
+    .form-section { background: radial-gradient(ellipse at 75% 25%, rgba(201,173,114,.10), transparent 35%), #191b16; border-top: 1px solid var(--line); }
+    .form-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 75px; align-items: start; }
+    .form-intro p { max-width: 440px; }
+    .form-points { margin: 30px 0 0; padding: 0; list-style: none; }
+    .form-points li { padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.08); color: var(--muted); font-size: 13px; }
+    .form-points li:before { content: "✦"; color: var(--gold); margin-right: 12px; }
+    form { background: #20221b; border: 1px solid var(--line); padding: 35px; }
+    .field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
+    .field { margin-bottom: 18px; }
+    label { display: block; color: #e4dfd1; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 8px; }
+    input,select,textarea { width: 100%; border: 1px solid rgba(255,255,255,.15); border-radius: 0; background: #171914; color: var(--ink); padding: 14px 14px; outline: none; min-height: 49px; }
+    input:focus,select:focus,textarea:focus { border-color: var(--gold); }
+    input::placeholder,textarea::placeholder { color: #777a6f; }
+    select { color: var(--muted); }
+    textarea { min-height: 112px; resize: vertical; }
+    .form-help { color: var(--soft); font-size: 11px; margin: -7px 0 18px; }
+    .checkline { display: flex; gap: 10px; align-items: flex-start; margin: 8px 0 22px; color: var(--muted); font-size: 11px; }
+    .checkline input { width: 15px; min-height: 15px; margin-top: 3px; accent-color: var(--gold); }
+    .checkline a { color: var(--gold2); text-decoration: underline; }
+    form .btn { width: 100%; }
+    .form-status { display: none; margin-top: 18px; padding: 14px 16px; border: 1px solid var(--line); color: var(--ink); font-size: 13px; }
+    .form-status.show { display: block; }
+    .form-status.error { border-color: #a76e5f; }
+    .honeypot { position: absolute; left: -5000px; width: 1px; height: 1px; overflow: hidden; }
+    footer { padding: 35px 0; border-top: 1px solid rgba(255,255,255,.08); }
+    .footer-row { display: flex; justify-content: space-between; align-items: center; gap: 25px; color: var(--soft); font-size: 11px; }
+    .footer-links { display: flex; gap: 22px; }
+    .footer-links a:hover { color: var(--gold2); }
+    .disclaimer { max-width: 780px; font-size: 11px; color: #777a70; margin: 24px 0 0; }
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr .55fr; gap: 15px; }
+      .source-gallery { grid-template-columns: 1fr 1fr; }
+      .source-card:first-child { grid-column: 1 / -1; }
+      .hero-art { min-height: 300px; }
+      .two-col,.form-layout { gap: 42px; }
+      .nav-links { gap: 16px; }
+      .cards { gap: 10px; }
+      .card { padding: 23px; }
+    }
+    @media (max-width: 700px) {
+      .wrap { width: min(100% - 34px, var(--max)); }
+      .nav { min-height: 66px; }
+      .menu-toggle { display: block; }
+      .nav-links { display: none; position: absolute; top: 66px; left: 0; right: 0; padding: 20px 24px 25px; background: #171914; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 18px; }
+      .nav-links.open { display: flex; }
+      .nav-links .btn { width: 100%; }
+      .hero { min-height: auto; }
+      .source-gallery { grid-template-columns: 1fr; }
+      .source-card:first-child { grid-column: auto; }
+      .source-card img, .source-card:first-child img { height: 230px; min-height: 0; }
+      .hero-grid { display: block; padding: 75px 0 70px; }
+      .hero-art { min-height: 220px; margin: 35px auto 0; max-width: 260px; }
+      .seal-caption { font-size: 10px; }
+      .hero:before { width: 450px; height: 450px; right: -250px; top: 230px; }
+      .hero:after { right: -80px; top: 280px; }
+      .hero-copy > p { font-size: 15px; }
+      .hero-actions .btn { width: 100%; }
+      .trust-items { grid-template-columns: 1fr; }
+      .trust-item { border-right: 0; border-bottom: 1px solid var(--line); padding: 16px; }
+      section { padding: 75px 0; }
+      .two-col,.form-layout { grid-template-columns: 1fr; gap: 30px; }
+      .cards,.steps { grid-template-columns: 1fr; }
+      .card { min-height: auto; }
+      .card-num { margin-bottom: 13px; }
+      .approach-grid,.fit-grid,.field-grid { grid-template-columns: 1fr; gap: 0; }
+      .approach { margin-bottom: 12px; }
+      form { padding: 24px 19px; }
+      .footer-row { flex-direction: column; align-items: flex-start; }
+      .footer-links { flex-wrap: wrap; }
+      h1 { font-size: clamp(42px, 12vw, 59px); }
+    }
+
+    /* Floating WhatsApp contact button */
+    .whatsapp-float {
+      position: fixed; right: 24px; bottom: 24px; z-index: 1000;
+      display: inline-flex; align-items: center; gap: 11px;
+      min-height: 58px; padding: 0 19px; border-radius: 999px;
+      background: #25D366; color: #082b16;
+      box-shadow: 0 8px 28px rgba(0,0,0,.38);
+      font: 700 14px/1 var(--sans); letter-spacing: .01em;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .whatsapp-float:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(0,0,0,.45); }
+    .whatsapp-float svg { width: 25px; height: 25px; flex: 0 0 25px; }
+    .whatsapp-float:focus-visible { outline: 3px solid var(--gold2); outline-offset: 4px; }
+    @media (max-width: 700px) {
+      .whatsapp-float { right: 16px; bottom: 16px; min-height: 54px; padding: 0 16px; font-size: 13px; }
+    }
+
+
+    /* Cookie consent interface */
+    .cookie-banner { position: fixed; z-index: 2000; left: 22px; bottom: 22px; width: min(470px, calc(100vw - 32px)); padding: 25px; background: #20221b; border: 1px solid rgba(201,173,114,.55); box-shadow: 0 18px 60px rgba(0,0,0,.55); color: var(--ink); display: none; }
+    .cookie-banner.is-visible { display: block; }
+    .cookie-banner h2 { font-size: 25px; margin: 0 0 10px; }
+    .cookie-banner p { font-size: 13px; line-height: 1.65; margin: 0 0 17px; }
+    .cookie-actions { display: flex; flex-wrap: wrap; gap: 9px; }
+    .cookie-actions button, .cookie-save { min-height: 42px; padding: 0 15px; border: 1px solid var(--gold); background: var(--gold); color: #171710; font: 700 11px var(--sans); letter-spacing: .06em; cursor: pointer; }
+    .cookie-actions .secondary, .cookie-save.secondary { background: transparent; color: var(--ink); border-color: rgba(243,240,231,.3); }
+    .cookie-actions button:hover, .cookie-save:hover { border-color: var(--gold2); background: var(--gold2); color: #171710; }
+    .cookie-prefs { display: none; margin-top: 18px; padding-top: 15px; border-top: 1px solid var(--line); }
+    .cookie-prefs.is-open { display: block; }
+    .cookie-pref { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .cookie-pref strong { display: block; color: var(--ink); font-size: 13px; }
+    .cookie-pref small { display: block; color: var(--muted); font-size: 11px; line-height: 1.5; margin-top: 3px; }
+    .cookie-pref input { width: 19px; min-height: 19px; margin: 3px 0 0; accent-color: var(--gold); flex: 0 0 auto; }
+    .cookie-pref input:disabled { opacity: .6; }
+    .cookie-links { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 15px; font-size: 11px; }
+    .cookie-links a, .cookie-links button { color: var(--gold2); text-decoration: underline; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; }
+    .cookie-save { margin-top: 14px; width: 100%; }
+    .privacy-choice-link { cursor: pointer; }
+    @media (max-width: 700px) { .cookie-banner { left: 10px; bottom: 10px; width: calc(100vw - 20px); padding: 20px; max-height: 82vh; overflow-y: auto; } .cookie-actions button { flex: 1 1 42%; } }
+
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *,*:before,*:after { transition: none !important; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="Семья Ноах — главная"><span class="brand-mark"><span></span></span> Семья Ноах</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Меню</button>
+    <nav class="nav-links" id="navLinks" aria-label="Основная навигация">
+      <a href="#family-heritage">О семье</a>
+      <a href="#services">С чем работаем</a>
+      <a href="#approach">Подход</a>
+      <a href="#reading">Разбор</a>
+      <a href="#process">Как всё проходит</a>
+      <a href="#faq">Вопросы</a>
+      <a class="btn" href="#free-reading">Бесплатный разбор <span class="arrow">↗</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Семейная каббалистическая традиция · Отношения и брак</span>
+        <h1>Отношения и брак<br><span class="gold">взгляд через Каббалу</span></h1>
+        <p>Мы опираемся на каббалистические знания, которые передавались в семье Ноах из поколения в поколение. Смотрим на динамику пары, совместимость и внутренние причины того, как складываются близость, серьёзные намерения и брак. В каждой истории разбираемся отдельно, без готовых шаблонов.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#free-reading">Получить бесплатный разбор <span class="arrow">↗</span></a>
+          <a class="btn btn-outline" href="#approach">Как мы работаем</a>
+        </div>
+        <div class="micro">Традиция семьи из поколения в поколение. Индивидуальный разбор каждой пары.</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="seal">
+          <svg viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="210" cy="196" r="166" stroke="#C9AD72" stroke-opacity=".42"/>
+            <circle cx="210" cy="196" r="145" stroke="#C9AD72" stroke-opacity=".22" stroke-dasharray="2 8"/>
+            <path d="M210 36V356M50 196H370M97 83L323 309M323 83L97 309" stroke="#C9AD72" stroke-opacity=".28"/>
+            <path d="M210 67L322 132V260L210 325L98 260V132L210 67Z" stroke="#D7BD83" stroke-opacity=".8" stroke-width="1.2"/>
+            <path d="M210 67L210 325M98 132L322 260M322 132L98 260" stroke="#D7BD83" stroke-opacity=".58"/>
+            <circle cx="210" cy="67" r="8" fill="#171914" stroke="#D7BD83"/>
+            <circle cx="98" cy="132" r="8" fill="#171914" stroke="#D7BD83"/>
+            <circle cx="322" cy="132" r="8" fill="#171914" stroke="#D7BD83"/>
+            <circle cx="154" cy="196" r="8" fill="#171914" stroke="#D7BD83"/>
+            <circle cx="266" cy="196" r="8" fill="#171914" stroke="#D7BD83"/>
+            <circle cx="210" cy="260" r="8" fill="#171914" stroke="#D7BD83"/>
+            <circle cx="210" cy="325" r="8" fill="#171914" stroke="#D7BD83"/>
+            <circle cx="210" cy="196" r="18" fill="#171914" stroke="#D7BD83" stroke-width="1.2"/>
+            <path d="M202 196H218M210 188V204" stroke="#D7BD83" stroke-width="1"/>
+          </svg>
+          <div class="seal-caption">Спокойный разбор · Личный подход</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="family-heritage" class="dark-section">
+    <div class="wrap two-col">
+      <div>
+        <span class="eyebrow">Семейное наследие</span>
+        <h2>Род с историей. <span class="gold">Знание, которое передают из рук в руки.</span></h2>
+      </div>
+      <div>
+        <p>Семья Ноах происходит из еврейского священнического рода, по преданию восходящего к Ноаху.</p>
+        <p>Вместе с этим наследием в семье бережно сохраняли и передавали от поколения к поколению каббалистические знания и учения. Сегодня именно этот опыт лежит в основе нашей работы с отношениями и семьёй.</p>
+        <p>Мы смотрим через это знание на совместимость, повторяющиеся сценарии в отношениях и скрытые узлы между людьми. Каждое обращение смотрим вживую, без лишней суеты и с честными ориентирами с самого начала.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-strip">
+    <div class="wrap trust-items">
+      <div class="trust-item"><strong>Личный разбор</strong>Никаких общих советов под копирку</div>
+      <div class="trust-item"><strong>Традиция поколений</strong>Каббалистический опыт, сохранённый в семье Ноах</div>
+      <div class="trust-item"><strong>Честные рамки</strong>Без пустых гарантий и навязывания</div>
+    </div>
+  </div>
+
+
+  <section id="kabbalistic-sources" class="dark-section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Источники нашей традиции</span>
+        <h2>Классические тексты Каббалы. <span class="gold">Язык символов.</span></h2>
+        <p>В образах и логике работы мы опираемся на ключевые книги и понятия еврейской мистики — Зоар, Сефер Йецира и Древо Жизни.</p>
+      </div>
+      <div class="source-gallery">
+        <article class="source-card">
+  <img src="/sefer-hazohar-study.png" alt="Открытая книга на иврите и свиток со схемой десяти Сфирот" loading="lazy">
+  <div class="source-copy"><h3>Зоар</h3><p>Один из главных памятников еврейской мистики и базовых источников каббалистической традиции.</p></div>
+</article>
+<article class="source-card">
+  <img src="/tree-of-life-and-sefer-yetzirah.png" alt="Художественный образ Сефер Йецира рядом с изображением Древа Жизни">
+  <div class="source-copy"><h3>Сефер Йецира</h3><p>Древний текст о сотворении мира через числа, буквы и внутреннее устройство реальности.</p></div>
+</article>
+<article class="source-card">
+  <img src="/kabbalistic-sources.png" alt="Натюрморт со старинными каббалистическими книгами и схемой Древа Жизни" loading="lazy" style="object-position: center top;">
+  <div class="source-copy"><h3>Древо Жизни</h3><p>Символическая схема десяти Сфирот, показывающая связь высших сил и проявленного мира.</p></div>
+</article>
+      </div>
+      <p class="source-note">Иллюстрации на этой странице созданы специально для сайта в художественной манере — это не фотографии старинных рукописей и не копии конкретных изданий.</p>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">С чем обращаются</span>
+        <h2>Разные ситуации в паре. <span class="gold">Отдельный взгляд на каждую.</span></h2>
+        <p>В отношениях бывают разные точки и кризисы. Первый разбор помогает понять, в чём суть происходящего и стоит ли вообще предпринимать какие-то шаги.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="card-num">01 / Возвращение связи</div><h3>Восстановление отношений и чувств</h3><p>Когда пара разошлась, между людьми возник холод или пропал контакт, хочется трезво оценить шанс снова сойтись.</p></article>
+        <article class="card"><div class="card-num">02 / Серьёзный шаг</div><h3>Укрепление отношений и обязательств</h3><p>Для пар, которым нужно больше ясности, опоры и уверенности в том, что союз движется в крепкую сторону.</p></article>
+        <article class="card"><div class="card-num">03 / Брак</div><h3>Лад и гармония в браке</h3><p>Для супругов, уставших от одних и тех же ссор и отчуждения, когда важно вернуть тепло и взаимопонимание.</p></article>
+        <article class="card"><div class="card-num">04 / Совместимость</div><h3>Совместимость по Каббале</h3><p>Помогает заранее увидеть, как устроено взаимодействие двух людей, прежде чем связывать жизнь или принимать крупное решение.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach">
+    <div class="wrap two-col">
+      <div>
+        <span class="eyebrow">Не просто громкие слова</span>
+        <h2>Отношениям нужно больше, чем <span class="gold">дежурный ответ.</span></h2>
+      </div>
+      <div>
+        <p>Когда в отношениях повисает неопределённость, естественно искать почву под ногами. Кто-то хочет укрепить союз, кто-то — вернуть человека после разрыва, а кто-то не понимает, почему пара снова и снова упирается в ту же стену.</p>
+        <p>Мы начинаем с картины целиком. В нашей семейной традиции разбор сначала смотрит на совместимость, внутренний склад каждого человека и характер самой связи — и только потом имеет смысл говорить о том, нужно ли что-то делать дальше.</p>
+        <div class="side-note">Первый шаг — не обещание чудес, а честный взгляд на то, есть ли здесь живой смысл двигаться дальше.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark-section" id="reading">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Три опоры разбора</span>
+        <h2>Сначала понять суть, <span class="gold">потом действовать.</span></h2>
+        <p>Первичный разбор строится вокруг трёх вещей. Вместе они дают понятную картину пары и помогают решить, есть ли смысл продолжать.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-num">01 / Совместимость</div>
+          <h3>Как сходятся ваши характеры и линии?</h3>
+          <p>Смотрим имена, даты рождения и материнскую линию в рамках каббалистического подхода — насколько вообще возможны живой диалог, понимание и общее движение вперёд.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">02 / Внутренний склад</div>
+          <h3>Из чего складывается каждый из вас?</h3>
+          <p>Разбираем внутренние установки и привычки в паре, которые влияют на открытость, привязанность, конфликты, близость и умение удерживать устойчивость.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">03 / Сама связь</div>
+          <h3>Что сейчас происходит между вами?</h3>
+          <p>Оцениваем реальное положение дел в паре, сопутствующие обстоятельства и то, виден ли рабочий путь, за который стоит браться.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two-col">
+      <div>
+        <span class="eyebrow">Традиция семьи Ноах</span>
+        <h2>Семейная традиция. Личный подход.</h2>
+        <p>Мы опираемся на каббалистический опыт и учения, которые передаются в нашей семье из поколения в поколение. Применяем этот взгляд к отношениям и браку, но каждого человека и каждую историю разбираем отдельно.</p>
+      </div>
+      <div class="approach-grid">
+        <article class="approach"><h3>Личный контекст</h3><p>Учитываем вашу историю, то, как всё развивалось, и чего вы сами хотите добиться или понять.</p></article>
+        <article class="approach"><h3>Трезвая оценка</h3><p>Вывод делаем только после первичного разбора. Если духовная работа здесь неуместна, так и скажем.</p></article>
+        <article class="approach"><h3>Живой разговор</h3><p>Сначала созваниваемся или списываемся лично — можно спокойно рассказать свою ситуацию и задать вопросы до разбора.</p></article>
+        <article class="approach"><h3>Понятные условия</h3><p>Если дальше имеет смысл вести работу, заранее прямо говорим о объёме, стоимости и реальных рамках.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <div class="quote-band">
+    <div class="wrap">
+      <blockquote>«Задача разбора — не сказать то, что хочется услышать, а помочь понять, во что действительно стоит вкладываться.»</blockquote>
+      <p>Семья Ноах · Каббалистический разбор отношений</p>
+    </div>
+  </div>
+
+  <section id="process" class="dark-section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Без лишних сложностей</span>
+        <h2>Как всё <span class="gold">проходит.</span></h2>
+        <p>Никаких обязательств что-то оплачивать нет. Вы получаете первичный разбор и сами решаете, идти дальше или остановиться.</p>
+      </div>
+      <div class="steps">
+        <article class="step"><div class="num">01</div><h3>Оставьте короткую заявку</h3><p>Заполните форму ниже — укажите контакт и в двух словах напишите, что сейчас происходит в отношениях.</p></article>
+        <article class="step"><div class="num">02</div><h3>Поговорим лично</h3><p>Мы свяжемся с вами, чтобы уточнить детали, ответить на первые вопросы и сказать, какие данные понадобятся для разбора.</p></article>
+        <article class="step"><div class="num">03</div><h3>Получите разбор и вывод</h3><p>Смотрим совместимость, внутренний склад и саму связь — и прямо говорим, есть ли смысл продолжать и каким путём.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Когда это действительно к месту</span>
+        <h2>Когда такой разбор <span class="gold">подходит, а когда нет?</span></h2>
+        <p>Честный подход начинается с простого факта: не каждой паре нужно одно и то же и далеко не в любой ситуации уместна духовная работа.</p>
+      </div>
+      <div class="fit-grid">
+        <article class="fit"><h3>Имеет смысл обратиться, когда</h3><p>Хотите разобраться в совместимости, укрепить отношения, оценить шанс на восстановление после разрыва или спокойно взвесить ситуацию перед важным шагом.</p></article>
+        <article class="fit"><h3>Лучше не обращаться, когда</h3><p>Ждёте стопроцентной гарантии, хотите сломать чужую волю или находитесь в ситуации давления, насилия либо прямой опасности. Безопасность и помощь специалистов — прежде всего.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark-section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Частые вопросы</span>
+        <h2>До того как <span class="gold">напишете.</span></h2>
+      </div>
+      <div class="faq">
+        <details><summary>Какую роль здесь играет Каббала?</summary><p>Мы опираемся на каббалистические знания и учения, которые сохранялись в семье Ноах из поколения в поколение. Они помогают увидеть совместимость, логику отношений и возможные точки опоры. Если речь заходит о дальнейшей духовной работе, её суть и границы мы объясняем заранее. Конкретный результат мы не гарантируем.</p></details>
+        <details><summary>Вы можете гарантировать, что партнёр вернётся?</summary><p>Нет. Гарантировать исход нельзя, а чужую свободную волю никто не отменяет. Задача разбора — трезво оценить ситуацию и сказать прямо, что здесь реально.</p></details>
+        <details><summary>Первый разбор действительно бесплатный?</summary><p>Да. Первичный разбор и разговор ни к чему вас не обязывают и ничего не стоят. Если дальше будет предложена платная работа, цену и условия обсуждаем отдельно до вашего решения.</p></details>
+        <details><summary>Что нужно указать для начала?</summary><p>На первом шаге достаточно имени, удобного контакта и краткого описания ситуации. Когда свяжемся, подскажем, понадобятся ли для разбора имена, даты рождения или другие детали.</p></details>
+        <details><summary>Сколько времени всё занимает?</summary><p>Всё зависит от самой ситуации и от того, потребуется ли продолжение после разбора. Сроки и рамки проговариваем заранее, до начала любой работы.</p></details>
+        <details><summary>Нужно ли находиться в Израиле?</summary><p>Нет, общаться и работать можно дистанционно. Заявку можно отправить из любой страны.</p></details>
+        <details><summary>Что если разбор покажет, что совместимости нет?</summary><p>Так и скажем напрямую. Смысл разбора в том, чтобы помочь вам выбрать верное решение, а не тянуть человека в процесс, который здесь не поможет.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="form-section" id="free-reading">
+    <div class="wrap form-layout">
+      <div class="form-intro">
+        <span class="eyebrow">С чего начать</span>
+        <h2>Начните с <span class="gold">бесплатного разбора.</span></h2>
+        <p>Кратко напишите, что у вас происходит. Мы посмотрим заявку и свяжемся с вами, чтобы обсудить дальнейшие шаги.</p>
+        <ul class="form-points">
+          <li>Бесплатный первичный разбор и разговор</li>
+          <li>Никаких обязательств продолжать</li>
+          <li>Каждую заявку смотрим отдельно</li>
+          <li>Прямо объясняем, какие шаги имеют смысл дальше</li>
+        </ul>
+      </div>
+      <form id="leadForm" action="https://formspree.io/f/xppdeper" method="POST">
+        <input type="hidden" name="_subject" value="Новая заявка на бесплатный разбор по Каббале">
+        <div class="honeypot" aria-hidden="true"><label>Не заполняйте это поле<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+        <div class="field">
+          <label for="fullName">Имя *</label>
+          <input id="fullName" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required>
+        </div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="whatsapp">WhatsApp</label>
+            <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="+7 900 000 00 00">
+          </div>
+          <div class="field">
+            <label for="email">Электронная почта</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com">
+          </div>
+        </div>
+        <p class="form-help">Оставьте хотя бы один способ связи. Для WhatsApp укажите код страны.</p>
+        <div class="field-grid">
+          <div class="field">
+            <label for="relationship">Что сейчас в отношениях</label>
+            <select id="relationship" name="relationship_situation">
+              <option value="">Выберите вариант</option>
+              <option>Мы вместе, но нет ясности в будущем</option>
+              <option>Расстались или недавно разошлись</option>
+              <option>Хочу наладить общение</option>
+              <option>Хочу укрепить брак</option>
+              <option>Хочу понять совместимость</option>
+              <option>Другое</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="goal">Чего вы ждёте</label>
+            <select id="goal" name="main_goal">
+              <option value="">Выберите вариант</option>
+              <option>Крепкие серьёзные отношения</option>
+              <option>Брак</option>
+              <option>Восстановление пары</option>
+              <option>Близость и взаимопонимание</option>
+              <option>Ясность и ориентир</option>
+              <option>Другое</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Коротко опишите ситуацию</label>
+          <textarea id="message" name="message" placeholder="Напишите только то, чем готовы поделиться на этом этапе."></textarea>
+        </div>
+        <label class="checkline"><input type="checkbox" id="adultConsent" required><span>Подтверждаю, что мне исполнилось 18 лет, и согласен на связь по моей заявке. С <a href="privacy.html" target="_blank" rel="noopener">Политикой конфиденциальности</a> ознакомлен.</span></label>
+        <button class="btn" id="submitBtn" type="submit">Отправить заявку на разбор <span class="arrow">↗</span></button>
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        <p class="form-help" style="margin:16px 0 0">Данные нужны только для ответа на ваш запрос. Пожалуйста, не указывайте пароли, платёжные данные и другую чувствительную информацию.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-row">
+      <a class="brand" href="#"><span class="brand-mark"><span></span></span> Семья Ноах</a>
+      <div class="footer-links"><a href="#approach">Подход</a><a href="#faq">Вопросы</a><a href="privacy.html">Политика конфиденциальности</a><button class="privacy-choice-link" type="button" data-open-cookie-settings>Настройки cookie</button></div>
+      <span>© <span id="year"></span> Семья Ноах</span>
+    </div>
+    <p class="disclaimer">Разборы носят характер духовной оценки и подсказок. Они не заменяют медицинскую, психологическую, научную или юридическую помощь, и конкретный результат не гарантируется. Никакая духовная практика не подменяет живой разговор, взаимное согласие и чужую свободную волю.</p>
+  </div>
+</footer>
+
+
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-modal="false" aria-labelledby="cookieTitle" aria-describedby="cookieDescription">
+  <h2 id="cookieTitle">Настройки конфиденциальности</h2>
+  <p id="cookieDescription">Сайт использует базовое хранилище для корректной работы. С вашего согласия Google Analytics помогает оценивать посещаемость, а Google Ads — эффективность рекламы. Можно принять всё, отклонить лишнее или выбрать вручную.</p>
+  <div class="cookie-actions" id="cookieMainActions">
+    <button type="button" id="cookieAcceptAll">Принять всё</button>
+    <button type="button" class="secondary" id="cookieRejectAll">Отклонить</button>
+    <button type="button" class="secondary" id="cookieCustomize">Настроить</button>
+  </div>
+  <div class="cookie-prefs" id="cookiePrefs">
+    <div class="cookie-pref"><span><strong>Обязательные</strong><small>Нужны для работы сайта и сохранения вашего выбора. Отключить нельзя.</small></span><input type="checkbox" checked disabled aria-label="Обязательные cookie всегда включены"></div>
+    <div class="cookie-pref"><span><strong>Аналитика</strong><small>Позволяет тегам Google Analytics в контейнере Google Tag Manager учитывать посещения сайта.</small></span><input type="checkbox" id="cookieAnalytics"></div>
+    <div class="cookie-pref"><span><strong>Реклама</strong><small>Позволяет работу замеров и персонализации Google Ads там, где это разрешено.</small></span><input type="checkbox" id="cookieAdvertising"></div>
+    <button type="button" class="cookie-save" id="cookieSave">Сохранить выбор</button>
+  </div>
+  <div class="cookie-links"><a href="privacy.html">Политика конфиденциальности</a><button type="button" data-open-cookie-settings>Выбор конфиденциальности</button></div>
+</div>
+
+<script>
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(open));
+  });
+  navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+  }));
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const form = document.getElementById('leadForm');
+  const statusBox = document.getElementById('formStatus');
+  const submitBtn = document.getElementById('submitBtn');
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    statusBox.className = 'form-status';
+    statusBox.textContent = '';
+    const whatsapp = document.getElementById('whatsapp').value.trim();
+    const email = document.getElementById('email').value.trim();
+    if (!whatsapp && !email) {
+      statusBox.textContent = 'Укажите номер WhatsApp или электронную почту, чтобы мы могли связаться с вами.';
+      statusBox.classList.add('show', 'error');
+      (!whatsapp ? document.getElementById('whatsapp') : document.getElementById('email')).focus();
+      return;
+    }
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Отправляем…';
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (response.ok) {
+        form.reset();
+        statusBox.textContent = 'Спасибо, заявка отправлена. Мы посмотрим её и свяжемся с вами по указанному контакту.';
+        statusBox.classList.add('show');
+      } else {
+        let message = 'Отправить заявку не удалось. Попробуйте ещё раз чуть позже.';
+        try {
+          const data = await response.json();
+          if (data && data.errors) message = data.errors.map(error => error.message).join(' ');
+        } catch (_) {}
+        statusBox.textContent = message;
+        statusBox.classList.add('show', 'error');
+      }
+    } catch (_) {
+      statusBox.textContent = 'Не удалось отправить из-за сбоя соединения. Проверьте интернет и попробуйте снова.';
+      statusBox.classList.add('show', 'error');
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = 'Отправить заявку на разбор <span class="arrow">↗</span>';
+    }
+  });
+</script>
+
+
+<script>
+/* Basic Google Consent Mode v2. GTM is not requested until the visitor opts in to Analytics and/or Advertising. */
+(function () {
+  const GTM_ID = 'GTM-5BJ6KJS8';
+  const KEY = 'Noah_family_cookie_consent_v1';
+  const banner = document.getElementById('cookieBanner');
+  if (!banner) return;
+  const prefs = document.getElementById('cookiePrefs');
+  const analyticsInput = document.getElementById('cookieAnalytics');
+  const adsInput = document.getElementById('cookieAdvertising');
+  const gpc = navigator.globalPrivacyControl === true;
+  let gtmLoaded = false;
+  let current = null;
+
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+  window.gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    functionality_storage: 'granted',
+    personalization_storage: 'denied',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  window.gtag('set', 'ads_data_redaction', true);
+  window.gtag('set', 'url_passthrough', false);
+
+  function readSaved() {
+    try { const raw = localStorage.getItem(KEY); return raw ? JSON.parse(raw) : null; }
+    catch (_) { return null; }
+  }
+  function normalized(value) {
+    return { analytics: value && value.analytics === true, advertising: !gpc && value && value.advertising === true, updatedAt: new Date().toISOString(), version: 1 };
+  }
+  function loadGTM(consent) {
+    if (gtmLoaded || (!consent.analytics && !consent.advertising)) return;
+    // Consent update is queued before the GTM script is inserted.
+    window.gtag('consent', 'update', {
+      analytics_storage: consent.analytics ? 'granted' : 'denied',
+      ad_storage: consent.advertising ? 'granted' : 'denied',
+      ad_user_data: consent.advertising ? 'granted' : 'denied',
+      ad_personalization: consent.advertising ? 'granted' : 'denied',
+      functionality_storage: 'granted',
+      security_storage: 'granted'
+    });
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    const first = document.getElementsByTagName('script')[0];
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(GTM_ID);
+    first.parentNode.insertBefore(script, first);
+    gtmLoaded = true;
+  }
+  function apply(consent, persist) {
+    current = normalized(consent);
+    if (persist) {
+      try { localStorage.setItem(KEY, JSON.stringify(current)); } catch (_) {}
+    }
+    if (gtmLoaded) {
+      window.gtag('consent', 'update', {
+        analytics_storage: current.analytics ? 'granted' : 'denied',
+        ad_storage: current.advertising ? 'granted' : 'denied',
+        ad_user_data: current.advertising ? 'granted' : 'denied',
+        ad_personalization: current.advertising ? 'granted' : 'denied'
+      });
+    } else {
+      loadGTM(current);
+    }
+    banner.classList.remove('is-visible');
+    prefs.classList.remove('is-open');
+  }
+  function showSettings() {
+    const value = current || readSaved() || { analytics: false, advertising: false };
+    analyticsInput.checked = value.analytics === true;
+    adsInput.checked = !gpc && value.advertising === true;
+    adsInput.disabled = gpc;
+    prefs.classList.add('is-open');
+    banner.classList.add('is-visible');
+    document.getElementById('cookieCustomize').setAttribute('aria-expanded', 'true');
+  }
+  document.getElementById('cookieAcceptAll').addEventListener('click', () => apply({ analytics: true, advertising: !gpc }, true));
+  document.getElementById('cookieRejectAll').addEventListener('click', () => apply({ analytics: false, advertising: false }, true));
+  document.getElementById('cookieCustomize').addEventListener('click', showSettings);
+  document.getElementById('cookieSave').addEventListener('click', () => apply({ analytics: analyticsInput.checked, advertising: adsInput.checked }, true));
+  document.querySelectorAll('[data-open-cookie-settings]').forEach(el => el.addEventListener('click', showSettings));
+  if (new URLSearchParams(window.location.search).has('privacy-settings')) showSettings();
+
+  // Start with denied consent. No Google request is made until optional consent is granted.
+  const saved = readSaved();
+  if (saved && saved.version === 1) {
+    current = normalized(saved);
+    if (gpc) current.advertising = false;
+    loadGTM(current);
+    if (gpc && saved.advertising === true) {
+      try { localStorage.setItem(KEY, JSON.stringify(current)); } catch (_) {}
+    }
+  } else {
+    banner.classList.add('is-visible');
+    if (gpc) {
+      const description = document.getElementById('cookieDescription');
+      description.textContent += ' Ваш браузер передал сигнал Global Privacy Control, поэтому рекламные cookie и передача данных для таргетированной рекламы отключены.';
+    }
+  }
+})();
+</script>
+
+<a class="whatsapp-float" href="https://wa.me/972552627612" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M16.02 3C8.85 3 3.02 8.78 3.02 15.9c0 2.27.6 4.49 1.75 6.44L3 29l6.87-1.79a13.1 13.1 0 0 0 6.15 1.52h.01c7.16 0 13-5.79 13-12.9 0-3.45-1.35-6.68-3.81-9.12A12.94 12.94 0 0 0 16.02 3Zm0 23.53h-.01c-1.9 0-3.76-.51-5.38-1.48l-.39-.23-4.08 1.06 1.09-3.96-.25-.4a10.65 10.65 0 0 1-1.64-5.62c0-5.88 4.82-10.66 10.75-10.66 2.87 0 5.57 1.11 7.6 3.13a10.55 10.55 0 0 1 3.15 7.54c0 5.88-4.82 10.66-10.84 10.66Zm5.9-7.98c-.32-.16-1.9-.93-2.2-1.03-.3-.11-.51-.16-.72.16-.21.32-.83 1.03-1.02 1.24-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.59-.96-.85-1.61-1.9-1.8-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.72-.99-2.36-.26-.62-.53-.54-.72-.55h-.62c-.21 0-.56.08-.86.4-.29.32-1.13 1.1-1.13 2.67s1.16 3.1 1.32 3.31c.16.21 2.28 3.45 5.52 4.84.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.77 2.17-1.51.27-.74.27-1.37.19-1.51-.08-.13-.29-.21-.61-.37Z"/>
+  </svg>
+  <span>WhatsApp</span>
+</a>
+</body>
+</html>
