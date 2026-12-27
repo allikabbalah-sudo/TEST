@@ -3,6 +3,11 @@
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101d19">
+<meta name="description" content="Дом Ноя — каббалисты из Израиля. Возвращение любви, любовная привязка, совместимость и поддержка пар в кризисные периоды. Бесплатный первичный разбор.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Дом Ноя | Возвращение любви и любовная привязка в практической каббале">
+<meta property="og:description" content="Практическая каббала из Израиля: разбор совместимости, восстановление отношений и конфиденциальная консультация.">
 <title>Дом Ноя | Возвращение любви и любовная привязка в практической каббале</title>
 <style>
 .menu-icon{width:24px;height:24px}
@@ -28,7 +33,7 @@ h3{font-size:clamp(23px,2vw,32px);line-height:1.35}
 b{font-size:.83em;font-weight:400;color:var(--gold);letter-spacing:.04em}
 b:before{content:"";display:inline-block;width:38px;height:1px;background:currentColor;margin-left:13px;vertical-align:middle}
 p{max-width:48ch;margin:.85em 0;opacity:.9}
-.cta{display:inline-flex;align-items:center;justify-content:space-between;gap:2em;color:#0b1b1b;background:#e2c28a;padding:.78em 1.4em;font-size:.97em;margin:.9em 0 .25em}
+.cta{display:inline-flex;align-items:center;justify-content:space-between;gap:2em;color:#0b1b1b;background:#e2c28a;padding:.78em 1.4em;font-size:.97em;margin:.9em 0 .25em;cursor:pointer}
 .cta:after{content:"→";font:1.45em Georgia}small{display:block;font-size:.8em;margin-top:.7em;opacity:.87}
 #issues,#how,#faq{background:var(--paper);color:var(--ink);--gold:#83422e;--line:#814d304a}
 #issues main{border-bottom:1px solid var(--line)}
@@ -193,6 +198,40 @@ h1{font-size:clamp(26px,8vw,52px)}
 small{font-size:12px}
 footer{flex-wrap:wrap;gap:1em}
 }
+
+/* Lead form inside contact card */
+.lead-form{margin-top:1.1em;text-align:right}
+.lead-form .field{margin-bottom:.75em}
+.lead-form label{display:block;font-size:.78em;color:var(--gold);margin-bottom:.25em}
+.lead-form input,.lead-form select,.lead-form textarea{width:100%;padding:.65em .75em;border:1px solid var(--line);background:#0b1718;color:var(--paper);font:inherit;font-size:.86em}
+.lead-form textarea{min-height:76px;resize:vertical}
+.lead-form .checkline{display:flex;gap:.5em;align-items:flex-start;font-size:.75em;line-height:1.45;margin:.6em 0 .85em;opacity:.92}
+.lead-form .checkline input{width:auto;margin-top:.2em;flex:0 0 auto}
+.lead-form .checkline a{color:var(--gold);text-decoration:underline}
+.lead-form .cta{width:100%;justify-content:center}
+.form-status{display:none;margin-top:.75em;padding:.65em .75em;border:1px solid var(--line);background:#0b1718;font-size:.82em;text-align:right}
+.form-status.show{display:block}
+.form-status.error{border-color:#c96d5b}
+.honeypot{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
+.footer-links{display:flex;flex-wrap:wrap;gap:1.2em;align-items:center}
+.footer-links button{background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0;text-decoration:underline}
+
+/* Cookie consent interface */
+.cookie-banner{position:fixed;z-index:2000;left:22px;bottom:22px;width:min(470px,calc(100vw - 32px));padding:22px;background:#0e1d1c;color:var(--paper);border:1px solid var(--gold);box-shadow:0 18px 60px rgba(0,0,0,.55);display:none;text-align:right}
+.cookie-banner.is-visible{display:block}
+.cookie-banner h2{font-size:24px;margin:0 0 8px;color:var(--gold)}
+.cookie-banner p{font-size:13px;line-height:1.6;margin:0 0 14px;opacity:.92}
+.cookie-actions{display:flex;flex-wrap:wrap;gap:8px}
+.cookie-actions button,.cookie-save{min-height:40px;padding:0 14px;border:1px solid var(--gold);background:#dec294;color:#171b14;font-weight:700;font-size:12px;cursor:pointer}
+.cookie-actions .secondary{background:transparent;color:var(--paper)}
+.cookie-prefs{display:none;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.cookie-prefs.is-open{display:block}
+.cookie-pref{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.cookie-pref small{display:block;font-size:11px;opacity:.82;margin-top:2px}
+.cookie-pref input{width:18px;height:18px;accent-color:var(--gold);flex:0 0 auto}
+.cookie-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:12px}
+.cookie-links a,.cookie-links button{color:var(--gold);text-decoration:underline;background:none;border:0;padding:0;cursor:pointer}
+.cookie-save{margin-top:12px;width:100%}
 </style>
 </head>
 <body>
@@ -241,7 +280,45 @@ footer{flex-wrap:wrap;gap:1em}
 <p>С самого начала мы вместе определим, какой результат важен именно для вас. От этого и будем отталкиваться в нашей работе.</p><div class="languages" dir="ltr"><bdi lang="he">עברית</bdi> · <bdi lang="en">English</bdi> · <bdi lang="ru">Русский</bdi> · <bdi lang="es">Español</bdi></div></div>
 <aside id="contact"><b>Первичный разбор бесплатно</b>
 <h3>Начнём с личной беседы</h3>
-<p>Напишите нам в WhatsApp, чтобы договориться о времени разговора. Личные подробности можно оставить для самой беседы.</p><a class="cta" href="https://wa.me/972552627612">Записаться в WhatsApp</a><small>20 минут · Без обязательств</small><small>Разбор — это духовная консультация. Возобновление отношений зависит от вас обоих. Мы не гарантируем результат.</small></aside></main></section>
+<p>Оставьте заявку на разбор или напишите нам в WhatsApp, чтобы договориться о времени разговора.</p>
+
+<form class="lead-form" id="leadForm" action="https://formspree.io/f/xppdeper" method="POST">
+  <input type="hidden" name="_subject" value="Новая заявка на бесплатный разбор | Дом Ноя">
+  <div class="honeypot" aria-hidden="true"><label>Не заполняйте это поле<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+  <div class="field">
+    <label for="fullName">Имя *</label>
+    <input id="fullName" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required>
+  </div>
+  <div class="field">
+    <label for="whatsapp">WhatsApp</label>
+    <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="+7 900 000 00 00">
+  </div>
+  <div class="field">
+    <label for="email">Электронная почта</label>
+    <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com">
+  </div>
+  <div class="field">
+    <label for="relationship">Что сейчас в отношениях</label>
+    <select id="relationship" name="relationship_situation">
+      <option value="">Выберите вариант</option>
+      <option>Расстались и хотим снова быть вместе</option>
+      <option>Перестали общаться</option>
+      <option>У одного из нас появился кто-то ещё</option>
+      <option>Отдалились друг от друга</option>
+      <option>Кризис в браке</option>
+      <option>Другое</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="message">Коротко о ситуации</label>
+    <textarea id="message" name="message" placeholder="Напишите только то, чем готовы поделиться."></textarea>
+  </div>
+  <label class="checkline"><input type="checkbox" id="adultConsent" required><span>Мне исполнилось 18 лет, согласен на связь по заявке. С <a href="privacy.html" target="_blank" rel="noopener">Политикой конфиденциальности</a> ознакомлен.</span></label>
+  <button class="cta" id="submitBtn" type="submit">Отправить заявку</button>
+  <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+</form>
+
+<a class="cta" href="https://wa.me/972552627612">Записаться в WhatsApp</a><small>20 минут · Без обязательств</small><small>Разбор — это духовная консультация. Возобновление отношений зависит от вас обоих. Мы не гарантируем результат.</small></aside></main></section>
 <section id="faq"><img class="rule9" src="images/divider.svg" alt="">
 <main><div><b>Прежде чем обратиться в Дом Ноя</b>
 <h2>Частые <span>вопросы</span></h2></div><div class="answers">
@@ -261,7 +338,32 @@ footer{flex-wrap:wrap;gap:1em}
 <p>Стоимость зависит от вашей ситуации и от того, какой подход мы предложим. Если мы сможем вам помочь, вы узнаете все подробности, включая стоимость, прежде чем примете решение.</p></details></div><div class="invite">
 <h3>Остались вопросы?</h3>
 <p>Напишите нам в Дом Ноя. Мы ответим лично и конфиденциально.</p><a class="cta" href="https://wa.me/972552627612">Записаться на бесплатный разбор</a></div></main>
-<footer><label dir="ltr">HOUSE OF NOAH　 /　 ISRAEL</label><a href="#home">Наверх ↑</a></footer></section>
+<footer>
+  <label dir="ltr">HOUSE OF NOAH  /  ISRAEL</label>
+  <div class="footer-links">
+    <a href="privacy.html">Политика конфиденциальности</a>
+    <button type="button" data-open-cookie-settings>Настройки cookie</button>
+    <a href="#home">Наверх ↑</a>
+  </div>
+</footer></section>
+
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-modal="false" aria-labelledby="cookieTitle" aria-describedby="cookieDescription">
+  <h2 id="cookieTitle">Настройки конфиденциальности</h2>
+  <p id="cookieDescription">Сайт использует базовое хранилище для корректной работы. С вашего согласия Google Analytics помогает оценивать посещаемость, а Google Ads — эффективность рекламы.</p>
+  <div class="cookie-actions">
+    <button type="button" id="cookieAcceptAll">Принять всё</button>
+    <button type="button" class="secondary" id="cookieRejectAll">Отклонить</button>
+    <button type="button" class="secondary" id="cookieCustomize">Настроить</button>
+  </div>
+  <div class="cookie-prefs" id="cookiePrefs">
+    <div class="cookie-pref"><span><strong>Обязательные</strong><small>Нужны для работы сайта и сохранения вашего выбора.</small></span><input type="checkbox" checked disabled aria-label="Обязательные cookie всегда включены"></div>
+    <div class="cookie-pref"><span><strong>Аналитика</strong><small>Позволяет тегам Google Analytics в GTM учитывать посещения.</small></span><input type="checkbox" id="cookieAnalytics"></div>
+    <div class="cookie-pref"><span><strong>Реклама</strong><small>Позволяет работу замеров и персонализации Google Ads.</small></span><input type="checkbox" id="cookieAdvertising"></div>
+    <button type="button" class="cookie-save" id="cookieSave">Сохранить выбор</button>
+  </div>
+  <div class="cookie-links"><a href="privacy.html">Политика конфиденциальности</a></div>
+</div>
+
 <script>
 const bar=document.getElementById('bar'), toggle=bar.querySelector('button');
 const closeMenu=()=>toggle.setAttribute('aria-expanded','false');
@@ -270,6 +372,150 @@ document.addEventListener('click',e=>{if(!toggle.contains(e.target))closeMenu()}
 document.addEventListener('focusin',e=>{if(!bar.contains(e.target))closeMenu()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){closeMenu();toggle.focus()}});
 window.addEventListener('resize',()=>{if(window.innerWidth>960)closeMenu()});
+
+const form = document.getElementById('leadForm');
+const statusBox = document.getElementById('formStatus');
+const submitBtn = document.getElementById('submitBtn');
+if (form) {
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    statusBox.className = 'form-status';
+    statusBox.textContent = '';
+    const whatsapp = document.getElementById('whatsapp').value.trim();
+    const email = document.getElementById('email').value.trim();
+    if (!whatsapp && !email) {
+      statusBox.textContent = 'Укажите номер WhatsApp или электронную почту, чтобы мы могли связаться с вами.';
+      statusBox.classList.add('show', 'error');
+      (!whatsapp ? document.getElementById('whatsapp') : document.getElementById('email')).focus();
+      return;
+    }
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Отправляем…';
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (response.ok) {
+        form.reset();
+        statusBox.textContent = 'Спасибо, заявка отправлена. Мы посмотрим её и свяжемся с вами.';
+        statusBox.classList.add('show');
+      } else {
+        let message = 'Отправить заявку не удалось. Попробуйте ещё раз чуть позже.';
+        try {
+          const data = await response.json();
+          if (data && data.errors) message = data.errors.map(error => error.message).join(' ');
+        } catch (_) {}
+        statusBox.textContent = message;
+        statusBox.classList.add('show', 'error');
+      }
+    } catch (_) {
+      statusBox.textContent = 'Не удалось отправить из-за сбоя соединения. Проверьте интернет и попробуйте снова.';
+      statusBox.classList.add('show', 'error');
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Отправить заявку';
+    }
+  });
+}
+</script>
+
+<script>
+(function () {
+  const GTM_ID = 'GTM-5BJ6KJS8';
+  const KEY = 'Noah_family_cookie_consent_v1';
+  const banner = document.getElementById('cookieBanner');
+  if (!banner) return;
+  const prefs = document.getElementById('cookiePrefs');
+  const analyticsInput = document.getElementById('cookieAnalytics');
+  const adsInput = document.getElementById('cookieAdvertising');
+  const gpc = navigator.globalPrivacyControl === true;
+  let gtmLoaded = false;
+  let current = null;
+
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+  window.gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    functionality_storage: 'granted',
+    personalization_storage: 'denied',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  window.gtag('set', 'ads_data_redaction', true);
+  window.gtag('set', 'url_passthrough', false);
+
+  function readSaved() {
+    try { const raw = localStorage.getItem(KEY); return raw ? JSON.parse(raw) : null; }
+    catch (_) { return null; }
+  }
+  function normalized(value) {
+    return { analytics: value && value.analytics === true, advertising: !gpc && value && value.advertising === true, updatedAt: new Date().toISOString(), version: 1 };
+  }
+  function loadGTM(consent) {
+    if (gtmLoaded || (!consent.analytics && !consent.advertising)) return;
+    window.gtag('consent', 'update', {
+      analytics_storage: consent.analytics ? 'granted' : 'denied',
+      ad_storage: consent.advertising ? 'granted' : 'denied',
+      ad_user_data: consent.advertising ? 'granted' : 'denied',
+      ad_personalization: consent.advertising ? 'granted' : 'denied',
+      functionality_storage: 'granted',
+      security_storage: 'granted'
+    });
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    const first = document.getElementsByTagName('script')[0];
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(GTM_ID);
+    first.parentNode.insertBefore(script, first);
+    gtmLoaded = true;
+  }
+  function apply(consent, persist) {
+    current = normalized(consent);
+    if (persist) {
+      try { localStorage.setItem(KEY, JSON.stringify(current)); } catch (_) {}
+    }
+    if (gtmLoaded) {
+      window.gtag('consent', 'update', {
+        analytics_storage: current.analytics ? 'granted' : 'denied',
+        ad_storage: current.advertising ? 'granted' : 'denied',
+        ad_user_data: current.advertising ? 'granted' : 'denied',
+        ad_personalization: current.advertising ? 'granted' : 'denied'
+      });
+    } else {
+      loadGTM(current);
+    }
+    banner.classList.remove('is-visible');
+    prefs.classList.remove('is-open');
+  }
+  function showSettings() {
+    const value = current || readSaved() || { analytics: false, advertising: false };
+    analyticsInput.checked = value.analytics === true;
+    adsInput.checked = !gpc && value.advertising === true;
+    adsInput.disabled = gpc;
+    prefs.classList.add('is-open');
+    banner.classList.add('is-visible');
+  }
+  document.getElementById('cookieAcceptAll').addEventListener('click', () => apply({ analytics: true, advertising: !gpc }, true));
+  document.getElementById('cookieRejectAll').addEventListener('click', () => apply({ analytics: false, advertising: false }, true));
+  document.getElementById('cookieCustomize').addEventListener('click', showSettings);
+  document.getElementById('cookieSave').addEventListener('click', () => apply({ analytics: analyticsInput.checked, advertising: adsInput.checked }, true));
+  document.querySelectorAll('[data-open-cookie-settings]').forEach(el => el.addEventListener('click', showSettings));
+  if (new URLSearchParams(window.location.search).has('privacy-settings')) showSettings();
+
+  const saved = readSaved();
+  if (saved && saved.version === 1) {
+    current = normalized(saved);
+    if (gpc) current.advertising = false;
+    loadGTM(current);
+  } else {
+    banner.classList.add('is-visible');
+  }
+})();
 </script>
 </body>
 </html>
