@@ -397,10 +397,10 @@ if (form) {
         body: new FormData(form),
         headers: { 'Accept': 'application/json' }
       });
-      if (response.ok) {
+       if (response.ok) {
         form.reset();
-        statusBox.textContent = 'Спасибо, заявка отправлена. Мы посмотрим её и свяжемся с вами.';
-        statusBox.classList.add('show');
+        window.location.href = '  thankyou.html';
+        return;
       } else {
         let message = 'Отправить заявку не удалось. Попробуйте ещё раз чуть позже.';
         try {
