@@ -1,0 +1,275 @@
+<!doctype html><html lang="ru" dir="ltr">
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Дом Ноя | Возвращение любви и любовная привязка в практической каббале</title>
+<style>
+.menu-icon{width:24px;height:24px}
+*{box-sizing:border-box}
+:root{--ink:#0a1a1b;--gold:#dcbb82;--paper:#f1e8d6;--line:#c3a67660;--bar:78px;scroll-padding-top:calc(var(--bar) + 8px)}
+body{margin:0;background:var(--ink);color:var(--paper);font:clamp(16px,1.29vw,19px)/1.8 bodyfont,Arial,sans-serif}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9;opacity:.058;background:url("images/grain.svg")}
+a{color:inherit;text-decoration:none}a:hover,summary:hover{color:var(--gold)}:focus-visible{outline:2px solid #cf9649;outline-offset:4px}
+nav,footer,#links,nav>a:first-child{display:flex;align-items:center;justify-content:space-between}
+nav{position:sticky;top:0;z-index:10;height:var(--bar);padding:0 max(5vw,50vw - 660px);background:#09191af7;border-bottom:1px solid var(--line);font-size:15px;white-space:nowrap}
+nav>a:first-child{font:30px book,serif;gap:10px}nav img{color:var(--gold)}nav button{display:none}#links{gap:2.2vw}
+nav>a:last-child{border:1px solid var(--gold);padding:.5em 1.3em;color:var(--gold)}nav>a:last-child:hover,.cta:hover{background:#f3d9a7;color:#151a17}
+main,footer{width:min(88%,1240px);margin:auto}
+main{display:grid;grid-template-columns:43% 49%;gap:8%;align-items:center;padding:clamp(76px,8vw,140px) 0}
+main>*{min-width:0}
+#home main{min-height:calc(96svh - var(--bar));grid-template-columns:47% 49%;gap:4%;padding:3.8vw 0}
+.ark{display:block;width:100%;max-height:79svh;object-fit:contain;mix-blend-mode:screen;mask-image:linear-gradient(90deg,transparent,#000 7% 93%,transparent),linear-gradient(#000 93%,transparent);mask-composite:intersect}
+h1,h2,h3{font:normal clamp(40px,4.6vw,72px)/1.16 book,serif;letter-spacing:-.035em;margin:.38em 0;text-wrap:balance}
+h1{font-size:clamp(50px,6.3vw,98px);line-height:1.06;margin:.33em 0 .19em}
+h3{font-size:clamp(23px,2vw,32px);line-height:1.35}
+#home h3,#about h3,.arts h3{color:var(--gold)}
+#home h3{font-size:clamp(26px,2.6vw,41px);margin:0 0 .85em}
+b{font-size:.83em;font-weight:400;color:var(--gold);letter-spacing:.04em}
+b:before{content:"";display:inline-block;width:38px;height:1px;background:currentColor;margin-left:13px;vertical-align:middle}
+p{max-width:48ch;margin:.85em 0;opacity:.9}
+.cta{display:inline-flex;align-items:center;justify-content:space-between;gap:2em;color:#0b1b1b;background:#e2c28a;padding:.78em 1.4em;font-size:.97em;margin:.9em 0 .25em}
+.cta:after{content:"→";font:1.45em Georgia}small{display:block;font-size:.8em;margin-top:.7em;opacity:.87}
+#issues,#how,#faq{background:var(--paper);color:var(--ink);--gold:#83422e;--line:#814d304a}
+#issues main{border-bottom:1px solid var(--line)}
+.issues{list-style:none;padding:0;margin:0;font:clamp(21px,2vw,32px)/1.42 book,serif}
+.issues li,article,details{border-top:1px solid var(--line);padding:.7em 0}
+i{font:italic 16px Georgia;color:var(--gold);margin-left:1.4em}
+#how main{align-items:start}article:first-of-type{margin-top:1.25em}
+article p{margin:.25em 0;font-size:.96em}article h3{margin:.15em 0}
+#wisdom{background:#071516}#wisdom main{display:block}
+header,.closing{text-align:center}
+header h2{margin:.25em 0}header b:last-child:before{display:none}
+.folio{display:grid;grid-template-columns:47% 47%;gap:6%;align-items:center;margin:4vw 0 2vw}
+.tree{width:100%;border-radius:50%;mix-blend-mode:screen;filter:contrast(1.23);mask-image:radial-gradient(ellipse,#000 65%,transparent 71%)}
+figure{display:grid;grid-template-columns:32% 63%;gap:5%;align-items:center;margin:0;padding:.9em 0}
+figure+figure{border-top:1px solid var(--line)}
+.engraving{aspect-ratio:1;background-image:url(images/engravings.png);background-size:300% 100%;mix-blend-mode:screen}
+figcaption p{margin:0}#about{border-top:1px solid var(--line)}
+#about main{grid-template-columns:51% 41%}
+.languages{color:var(--gold);word-spacing:.32em;font-size:.88em}
+aside{padding:13% 9% 10%;border:1px solid var(--line);border-radius:49% 49% 0 0 / 22% 22% 0 0;text-align:center;outline:1px solid var(--line);outline-offset:7px;background:#102626}
+aside small:last-child{border-top:1px solid var(--line);padding-top:1em;margin-top:1.5em}
+#faq main{grid-template-columns:35% 59%;gap:6%;align-items:start}
+.answers{grid-area:1/2/3/3}details{padding:0}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;display:grid;grid-template-columns:2.3em 1fr 1em;align-items:baseline;padding:1.1em 0;list-style:none;line-height:1.5}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--gold);font:23px Georgia}details[open] summary:after{content:"−"}
+details p{margin:0 2.55em 1.3em 1em;font-size:.91em}
+#faq .cta{color:var(--paper);background:var(--ink)}
+footer{border-top:1px solid var(--line);padding:2em 0;font-size:.8em}footer label{font:12px Georgia;letter-spacing:.18em}
+@media(max-width:980px){
+:root{--bar:64px}nav{padding:0 4%;font-size:14px}nav button{display:grid;place-items:center;background:none;border:0;order:3;width:42px;height:44px;cursor:pointer}#links{display:none;position:absolute;inset:100% 0 auto;padding:10px 6%;background:#0a1a1b;max-height:75svh;overflow:auto}
+button[aria-expanded=true]+#links{display:block}#links a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+nav>a:last-child{background:#e2c28a;color:var(--ink);padding:.5em .9em}
+}
+@media(max-width:760px){
+nav{font-size:clamp(12px,3.45vw,15px)}nav>a:first-child{font-size:22px;gap:5px}nav>a:first-child img{width:29px}
+main,#home main,#about main,#faq main,.folio{display:flex;flex-direction:column;align-items:stretch;gap:28px;padding:55px 0}
+#home main{padding:34px 0 20px;min-height:0;gap:10px}
+h1{font-size:clamp(44px,12.9vw,72px)}h2{font-size:clamp(37px,10.4vw,56px)}
+#home h3{font-size:6.4vw}#home p{line-height:1.68}
+.ark,.tree{width:94%;max-width:410px;align-self:center}#home .cta,aside .cta{display:flex;gap:8px}
+.folio{padding:22px 0}aside{margin:15px 6px;padding:66px 7% 32px}footer label{font-size:10px;letter-spacing:.09em}footer{font-size:12px}
+}
+@font-face{font-family:book;src:url(fonts/serif.ttf)}@font-face{font-family:bodyfont;src:url(fonts/sans.ttf)}@font-face{font-family:TorahDisplay;src:url(fonts/serif-bold.ttf)}
+:root{--ink:#081d20;--paper:#f4edde;--gold:#dfc18a}
+#home{background:radial-gradient(ellipse at 26% 49%,#193334 0%,transparent 52%),#08191c}
+#home h1{line-height:1.09;margin-bottom:.35em}
+#home h1 span{display:inline-block;font-size:.53em;color:var(--gold);letter-spacing:-.018em;vertical-align:middle}
+#home .ark{mask-image:linear-gradient(#000 90%,transparent);filter:contrast(1.09)}
+#home .cta{min-width:min(315px,100%)}
+.cta{border:1px solid #715731;outline:1px solid #dfc18a;outline-offset:2px;margin-inline:3px}
+#issues,#how,#faq{background-color:#f2ead9;background-image:linear-gradient(105deg,#c2a57715,transparent 48%,#bd996d12);--gold:#803e2e}
+#issues h2,#about h2{font-size:clamp(36px,3.9vw,62px)}
+#issues h2 span,#how h2 span{color:#85412e}
+#how .cta{color:#743d2b;background:none;border:0;outline:0;border-bottom:1px solid currentColor;padding:.25em 0}
+#how article:first-of-type{margin-top:18px}
+#about h2 span{font-size:.69em;color:var(--gold)}
+.closing{display:flex;flex-direction:column;align-items:center;gap:10px}
+#wisdom{background:#09191a}
+#wisdom header:before,#contact:before{
+ content:"";display:block;width:124px;height:34px;margin:0 auto 14px;
+ background:center/contain no-repeat url("images/ornament.svg")}
+#contact{border-radius:48% 48% 0 0 / 24% 24% 0 0;padding:16% 8% 10%;background:linear-gradient(#162f30,#0c2123)}
+#faq .cta{outline-color:#1b3535}
+@media(max-width:760px){
+#home main{padding-top:32px}#home h1 span{font-size:.54em}
+#home .cta{min-width:0}#contact{padding:64px 6% 34px}
+#contact .cta,.invite .cta{font-size:15px;gap:.8em;padding:.8em}
+#home{background:linear-gradient(#08191c 40%,#112829)}
+#faq main{gap:38px}
+}
+:root{--ink:#101d19;--gold:#e2c798;--paper:#f9efd9;--line:#c29b5866}
+nav{background:#0b1613f5;backdrop-filter:blur(18px)}
+nav>a:first-child{font-size:32px;letter-spacing:-.05em}
+nav .seal{color:#e8ca91}
+#home{background:radial-gradient(ellipse at 26% 50%,#20332a 0%,transparent 55%),linear-gradient(130deg,#0b1613,#0c1916 66%,#151b16)}
+#home .ark{filter:contrast(1.12) saturate(.8);mask-image:linear-gradient(#000 87%,transparent)}
+#home h1{color:#fff5e0;letter-spacing:-.05em}
+#home h1 span{color:#dbb878;letter-spacing:-.02em}
+#home .cta,aside .cta,nav>a:last-child{background:#dec294;color:#171b14;outline-offset:3px;border:1px solid #a1844c}
+#home .cta:hover,aside .cta:hover,nav>a:last-child:hover{background:#f8e2b5}
+section{position:relative}
+.rule9{display:block;position:absolute;top:0;left:50%;transform:translate(-50%,-50%);width:min(260px,53vw);color:#bf9c60;z-index:1;pointer-events:none}
+#issues,#how,#faq{--gold:#73342f;--line:#67422a4d;color:#26231c;background:radial-gradient(ellipse at 75% 68%,#fcf5e4,transparent 70%),#eee2c9}
+#issues:before,#faq:before{content:"";position:absolute;inset:0;background:url("images/manuscript.svg");opacity:.045;filter:blur(1px);mask-image:linear-gradient(90deg,#000,transparent 20%,transparent 78%,#000);pointer-events:none}
+#issues main{display:block;border:0}
+#issues main>div{display:grid;grid-template-columns:1fr 1fr;column-gap:8%;align-items:center;margin-bottom:3em}
+#issues b{grid-column:1/-1}
+#issues h2 br{display:none}
+#issues h2 span:before{content:" "}
+#issues h2 span,#how h2 span{color:#743331}
+.issues{display:grid;grid-template-columns:1fr 1fr;column-gap:8%;font-size:clamp(21px,1.84vw,29px)}
+.issues li{padding:1em 0}
+#how .rule9{color:#945f37}
+#how{background:linear-gradient(#eee2c9,#f6ecd7 37%,#eddfc3);border-top:1px solid #956d3a52}
+#how main{grid-template-columns:39% 51%;gap:10%}
+#how main>div+div{padding-right:10%;border-right:1px solid var(--line)}
+#how h3{color:#622824}
+#wisdom{background:radial-gradient(ellipse at 75% 55%,#263022,transparent 48%),#0a1411}
+.lumens circle{opacity:.23}
+.lumens path{stroke-dasharray:4 96;opacity:0}
+@media(prefers-reduced-motion:no-preference){
+.lumens circle{animation:candle9 13s ease-in-out infinite}
+.lumens path{animation:stream9 24s linear infinite;opacity:.76}
+}
+@keyframes candle9{0%,26%,100%{opacity:.16}10%{opacity:.97}}
+@keyframes stream9{to{stroke-dashoffset:-100}}
+#wisdom .cta{background:none;color:var(--gold);outline:0;border:0;border-bottom:1px solid var(--line);padding:.5em 0}
+#about{background:#101d18;border:0}
+.desk9{display:block;width:100%;aspect-ratio:3/1;object-fit:cover;mask-image:linear-gradient(transparent,#000 20%,#000 78%,transparent);filter:saturate(.7)}
+#about main{padding-top:4vw}
+#contact{background:radial-gradient(ellipse at 50% 100%,#572929,#321b1c 80%);outline-color:#e2c79866}
+#contact h3{color:#ffe4b3}
+#faq main{grid-template-columns:32% 62%;grid-template-rows:auto auto;gap:2.4em 6%}
+#faq .invite{align-self:start}
+#faq .cta{background:#582827;outline-color:#582827;color:#fff2dc}
+#faq summary:hover{color:#73342f}
+@media(max-width:980px){#links{background:#0b1714}nav .seal{width:44px;height:44px}}
+@media(max-width:760px){
+nav>a:first-child{font-size:21px}nav>a:first-child .seal{width:35px;height:35px}
+#home main{padding-bottom:42px}
+#issues main>div{display:block;margin-bottom:1.5em}
+.issues{display:block;font-size:21px}.issues li{padding:.76em 0}
+#how main{gap:30px}#how main>div+div{padding:0;border:0}
+.arts figure{grid-template-columns:31% 64%}
+.desk9{aspect-ratio:1.65;object-position:60% center}
+#about main{padding-top:35px}
+#faq main{gap:24px}
+}
+
+html{hyphens:auto}
+nav,button,.cta{hyphens:none}
+nav{font-size:clamp(13px,1vw,16px);padding-inline:3%}
+#links{gap:1.55vw}
+nav>a:first-child{font-size:24px}
+h1{font-size:clamp(34px,4vw,65px);line-height:1.17}
+#home h1 span{display:block;font-size:.57em;margin:16px 0 23px}
+#home h1 br:last-of-type{display:none}
+h2,#about h2,#issues h2{font-size:clamp(32px,3.35vw,53px);line-height:1.2}
+#about h2 span{display:block;margin-top:.5em}
+#about h2 br{display:none}
+h3,.issues{font-size:clamp(20px,1.66vw,28px)}
+p{max-width:56ch}
+b:before{margin:0 12px 0 0}
+i{margin:0 .9em 0 0}
+#how main>div+div{padding:0 0 0 8%;border-right:none;border-left:1px solid var(--line)}
+.cta{max-width:100%;gap:1em;line-height:1.45}
+details p{margin:0 1em 1.3em 2.55em}
+#contact{padding:19% 7% 11%;border-radius:49% 49% 0 0 / 16% 16% 0 0}
+#faq main{grid-template-columns:35% 59%}
+@media(min-width:981px) and (max-width:1170px){nav{padding:0 1.5%;font-size:12px}nav>a:first-child{font-size:19px;gap:4px}nav .seal{width:39px}#links{gap:1vw}nav>a:last-child{padding:.5em}}
+@media(max-width:760px){
+nav{padding:0 2%;font-size:clamp(10px,2.95vw,14px)}
+nav>a:first-child{font-size:clamp(14px,4.2vw,21px);gap:4px}
+nav>a:last-child{padding:.8em .55em}
+nav button{width:34px;padding:3px}
+#links{font-size:16px}
+h1{font-size:clamp(26px,8vw,52px)}
+#home h1 span{font-size:.64em}
+#how main>div+div{padding:0;border:0}
+#contact{padding:80px 6% 34px}
+.cta{font-size:15px;white-space:normal;overflow-wrap:anywhere}
+small{font-size:12px}
+footer{flex-wrap:wrap;gap:1em}
+}
+</style>
+</head>
+<body>
+<nav id="bar" aria-label="Основная навигация"><a href="#home"><img class="seal" src="images/seal.svg" alt=""> Дом Ноя</a><button type="button" aria-label="Меню" aria-expanded="false" aria-controls="links"><img class="menu-icon" src="images/menu.svg" alt=""></button><div id="links"><a href="#issues">Отношения</a><a href="#how">Как мы работаем</a><a href="#wisdom">Тайное знание</a><a href="#about">О Доме Ноя</a><a href="#faq">Вопросы и ответы</a></div><a href="#contact">Бесплатный разбор</a></nav>
+<section id="home">
+<main><div><b>Дом Ноя  /  Каббалисты из Израиля</b>
+<h1>Возвращение любви<br>и любовная привязка<br><span>в традиции практической каббалы</span></h1>
+<p>С тех пор как вы расстались, прошло время. Но вы по-прежнему хотите быть вместе и не готовы поставить точку.</p>
+<p>В личной беседе мы разберёмся, насколько вы подходите друг другу, что привело к нынешней ситуации и какие у вас есть возможности. Разговор останется между нами.</p><a class="cta" href="#contact">Обсудить мою ситуацию</a><small>20 минут · Конфиденциально · Без обязательств</small></div><img class="ark" alt="Ноев ковчег среди волн и голубь с оливковой ветвью" src="images/ark.png"></main></section>
+<section id="issues"><img class="rule9" src="images/divider.svg" alt="">
+<main><div><b>Дом Ноя  /  Любовь и отношения</b>
+<h2>С какими трудностями<br><span>к нам обращаются</span></h2>
+<p>Даже если у вас другая история, вы можете рассказать её нам в личной конфиденциальной беседе.</p></div><ol class="issues"><li><i aria-hidden="true">01</i>Вы расстались и хотите снова быть вместе</li><li><i aria-hidden="true">02</i>Вы совсем перестали общаться</li><li><i aria-hidden="true">03</i>У одного из вас появился кто-то ещё</li><li><i aria-hidden="true">04</i>Вы вместе, но отдалились друг от друга</li><li><i aria-hidden="true">05</i>Трудно построить стабильные отношения, основанные на взаимной верности</li><li><i aria-hidden="true">06</i>Ваш брак переживает кризис</li></ol></main></section>
+<section id="how"><img class="rule9" src="images/divider-red.svg" alt="">
+<main><div><b>Первый разговор  /  Оценка ситуации</b>
+<h2>Мы берёмся<br><span>не за каждый случай.</span></h2>
+<p>Каждое обращение в Дом Ноя мы рассматриваем индивидуально и конфиденциально.</p>
+<p>Мы предложим вам конкретный план действий только в том случае, если после первого разбора будем уверены, что можем вам помочь.</p><a class="cta" href="#wisdom">О тайном знании</a></div><div><b>Что мы обсудим во время первого разговора</b>
+<article>
+<h3><i>01</i>Ваша совместимость</h3>
+<p>Опираясь на знания каббалы, мы изучаем ваши имена, даты рождения и другие сведения, чтобы понять, что вас сближает и в чём вы расходитесь.</p></article>
+<article>
+<h3><i>02</i>Что изменилось в отношениях</h3>
+<p>Вы расскажете свою историю, а мы вместе с вами разберёмся, когда вы начали отдаляться друг от друга, что произошло с тех пор и как вы уже пытались восстановить близость.</p></article>
+<article>
+<h3><i>03</i>Что можно сделать сейчас</h3>
+<p>Если по итогам разбора мы поймём, что можем работать вместе, то расскажем, какие у вас есть варианты.</p></article></div></main></section>
+<section id="wisdom"><img class="rule9" src="images/divider.svg" alt="">
+<main><header>
+<h2>Тайное <span>знание</span></h2><b>Три направления практической каббалы</b></header>
+<div class="folio"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 420 433.548" class="tree" role="img" aria-label="Древо жизни и десять сфирот"><image width="420" height="433.548" xlink:href="images/tree.png"/><defs><radialGradient id="glint9"><stop stop-color="#fffdea"/><stop offset=".24" stop-color="#ffdc90" stop-opacity=".96"/><stop offset="1" stop-color="#f7ab40" stop-opacity="0"/></radialGradient></defs><g aria-hidden="true" class="lumens"><path pathLength="100" d="M210 54L289 111H131L210 54V225L289 111V202H131V111L210 225L131 202V295H289V202L210 225L131 295L210 326L289 295L210 225V388" stroke="#ffe2a1" fill="none" stroke-width="1.35"/><circle fill="url(#glint9)" cx="210" cy="54" r="17" style="animation-delay:-13.0s"/><circle fill="url(#glint9)" cx="289" cy="111" r="17" style="animation-delay:-11.7s"/><circle fill="url(#glint9)" cx="131" cy="111" r="17" style="animation-delay:-10.4s"/><circle fill="url(#glint9)" cx="289" cy="202" r="17" style="animation-delay:-9.1s"/><circle fill="url(#glint9)" cx="131" cy="202" r="17" style="animation-delay:-7.8s"/><circle fill="url(#glint9)" cx="210" cy="225" r="17" style="animation-delay:-6.5s"/><circle fill="url(#glint9)" cx="289" cy="295" r="17" style="animation-delay:-5.199999999999999s"/><circle fill="url(#glint9)" cx="131" cy="295" r="17" style="animation-delay:-3.9000000000000004s"/><circle fill="url(#glint9)" cx="210" cy="326" r="17" style="animation-delay:-2.5999999999999996s"/><circle fill="url(#glint9)" cx="210" cy="388" r="17" style="animation-delay:-1.299999999999999s"/></g><g text-anchor="middle" font-size="19" font-family="TorahDisplay, Noto Serif Hebrew, serif" font-weight="bold" fill="#ffe1a1" stroke="#211f15" stroke-width="4" stroke-linejoin="round" style="paint-order:stroke fill" direction="rtl"><text x="210" y="88">כתר</text><text x="288" y="145">חכמה</text><text x="132" y="145">בינה</text><text x="289" y="236">חסד</text><text x="131" y="236">גבורה</text><text x="210" y="260">תפארת</text><text x="288" y="329">נצח</text><text x="132" y="329">הוד</text><text x="210" y="290">יסוד</text><text x="210" y="359">מלכות</text></g></svg><div class="arts">
+<figure><div class="engraving" role="img" aria-label="Пересекающиеся окружности образуют звезду Давида" style="background-position:right center"></div><figcaption>
+<h3>Тайна формы</h3>
+<p>Сакральная геометрия, символы и сочетания букв иврита.</p></figcaption></figure>
+<figure><div class="engraving" role="img" aria-label="Звуковые волны вокруг еврейской буквы алеф" style="background-position:center center"></div><figcaption>
+<h3>Тайна звука</h3>
+<p>Каббалистические традиции, связанные со звуком, частотой и намерением.</p></figcaption></figure>
+<figure><div class="engraving" role="img" aria-label="Золотой амулет с буквами иврита" style="background-position:left center"></div><figcaption>
+<h3>Тайна материи</h3>
+<p>Изготовление личных оберегов и амулетов по традициям каббалы.</p></figcaption></figure></div></div><div class="closing">Знания передаются из поколения в поколение. К каждому человеку мы находим свой подход.<a class="cta" href="#about">Познакомиться с Домом Ноя</a></div></main></section>
+<section id="about"><img class="desk9" loading="lazy" alt="" src="images/book.png">
+<main><div><b>Каббалисты из Израиля  /  Практическая каббала</b>
+<h2>Дом Ноя<br><span>Знания, которые передаются из поколения в поколение</span></h2>
+<p>Дом Ноя объединяет каббалистов из Израиля, которые занимаются практической каббалой. Мы специализируемся на возвращении любви и любовной привязке, а также помогаем парам в кризисные периоды. В работе мы опираемся на знания, которые передаются из поколения в поколение, и внимательно слушаем историю каждого, кто к нам обращается.</p>
+<p>Уже много лет мы работаем с людьми из Израиля и других стран мира. Мы ведём консультации на иврите, английском, русском и испанском языках и соблюдаем конфиденциальность. Многие клиенты рассказывают нам, как они довольны нашей поддержкой и тем, чего им удалось достичь.</p>
+<p>С самого начала мы вместе определим, какой результат важен именно для вас. От этого и будем отталкиваться в нашей работе.</p><div class="languages" dir="ltr"><bdi lang="he">עברית</bdi> · <bdi lang="en">English</bdi> · <bdi lang="ru">Русский</bdi> · <bdi lang="es">Español</bdi></div></div>
+<aside id="contact"><b>Первичный разбор бесплатно</b>
+<h3>Начнём с личной беседы</h3>
+<p>Напишите нам в WhatsApp, чтобы договориться о времени разговора. Личные подробности можно оставить для самой беседы.</p><a class="cta" href="https://wa.me/972552627612">Записаться в WhatsApp</a><small>20 минут · Без обязательств</small><small>Разбор — это духовная консультация. Возобновление отношений зависит от вас обоих. Мы не гарантируем результат.</small></aside></main></section>
+<section id="faq"><img class="rule9" src="images/divider.svg" alt="">
+<main><div><b>Прежде чем обратиться в Дом Ноя</b>
+<h2>Частые <span>вопросы</span></h2></div><div class="answers">
+<details><summary><i aria-hidden="true">01</i>Можно ли вернуть любовь, если мы давно не общаемся?</summary>
+<p>То, как долго вы не общаетесь, — лишь одно из обстоятельств, которые мы учитываем. Даже если после расставания прошло много времени, вы можете обратиться к нам за первичным разбором и обсудить возможные шаги.</p></details>
+<details><summary><i aria-hidden="true">02</i>А если у партнёра уже есть кто-то другой?</summary>
+<p>Вы можете обратиться к нам и в такой ситуации. Мы рассмотрим вашу историю с учётом всех обстоятельств и особенностей ваших отношений.</p></details>
+<details><summary><i aria-hidden="true">03</i>Что такое любовная привязка в практической каббале?</summary>
+<p>Любовная привязка — это духовная практика, основанная на традициях практической каббалы. Её цель — укрепить эмоциональную связь в паре и стремление обоих партнёров к стабильным отношениям, взаимной ответственности и верности.</p></details>
+<details><summary><i aria-hidden="true">04</i>Обязательно ли быть евреем, чтобы обратиться к вам?</summary>
+<p>Нет. В Дом Ноя обращаются люди самых разных вероисповеданий, национальностей и культур.</p></details>
+<details><summary><i aria-hidden="true">05</i>Когда можно ожидать результатов?</summary>
+<p>У каждой пары своя история, и многое зависит от обстоятельств. Во время первого разговора мы расскажем, чего, по нашей оценке, можно ожидать от работы с нами. Гарантировать конкретный результат или назвать точный срок мы не можем.</p></details>
+<details><summary><i aria-hidden="true">06</i>Останется ли моё обращение конфиденциальным?</summary>
+<p>Да. Конфиденциальность — один из главных принципов Дома Ноя. Мы понимаем, как непросто говорить о личном, и бережно относимся к тому, чем вы с нами делитесь.</p></details>
+<details><summary><i aria-hidden="true">07</i>Сколько стоит работа с вами?</summary>
+<p>Стоимость зависит от вашей ситуации и от того, какой подход мы предложим. Если мы сможем вам помочь, вы узнаете все подробности, включая стоимость, прежде чем примете решение.</p></details></div><div class="invite">
+<h3>Остались вопросы?</h3>
+<p>Напишите нам в Дом Ноя. Мы ответим лично и конфиденциально.</p><a class="cta" href="https://wa.me/972552627612">Записаться на бесплатный разбор</a></div></main>
+<footer><label dir="ltr">HOUSE OF NOAH　 /　 ISRAEL</label><a href="#home">Наверх ↑</a></footer></section>
+<script>
+const bar=document.getElementById('bar'), toggle=bar.querySelector('button');
+const closeMenu=()=>toggle.setAttribute('aria-expanded','false');
+toggle.addEventListener('click',()=>toggle.setAttribute('aria-expanded',String(toggle.getAttribute('aria-expanded')!=='true')));
+document.addEventListener('click',e=>{if(!toggle.contains(e.target))closeMenu()});
+document.addEventListener('focusin',e=>{if(!bar.contains(e.target))closeMenu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){closeMenu();toggle.focus()}});
+window.addEventListener('resize',()=>{if(window.innerWidth>960)closeMenu()});
+</script>
+</body>
+</html>
